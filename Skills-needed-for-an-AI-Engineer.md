@@ -1,7 +1,7 @@
 Checklist
 1. [Technical Foundation](Technical-Foundation)
 2. Software Engineering
-3. ML Basics
+3. [ML Basics](ML-Basics)
 4. Foundation Models and Model Selection
 5. Evaluation and Testing
 6. Prompt Engineering
