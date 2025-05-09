@@ -24,3 +24,4 @@ References:
 Marissa Wyss  
 [Website](https://www.gratitudedriven.com/)<br>
 [Youtube](https://www.youtube.com/@Gratitude.Driven)
+[Chip Huyen](https://github.com/chiphuyen)
