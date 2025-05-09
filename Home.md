@@ -8,4 +8,4 @@ Welcome to the ai-engineering wiki!
 
 
 References:
-[Marissa Wyss](https://www.youtube.com/@Gratitude.Driven)
+Marissa Wyss[Website](https://www.gratitudedriven.com/)[Youtube](https://www.youtube.com/@Gratitude.Driven)
