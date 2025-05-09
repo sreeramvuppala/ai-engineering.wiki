@@ -1,5 +1,5 @@
 Checklist
-1. Technical Foundation
+1. [Technical Foundation](Technical Foundation)
 2. Software Engineering
 3. ML Basics
 4. Foundation Models and Model Selection
